@@ -22,7 +22,14 @@ print(es_parell(7))
 # Exercici 3: Mitjana d'una llista
 # Crea una funció mitjana(numeros) que rebi una llista de números i en retorni la mitjana.
 # Fes servir un bucle for.
+print("\nejercicio3:")
+def mitjana(numeros):
+    suma = 0
+    for numero in numeros:
+        suma+= numero
+    return suma / len(numeros)
 
+print(mitjana([10,20,30,40,50]))
 # Exercici 4: Suma amb *args
 # Crea una funció sumar_tot(*args) que retorni la suma de tots els números rebuts.
 # Prova-la amb 2, 5 i 10 arguments.
