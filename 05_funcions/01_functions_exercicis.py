@@ -13,6 +13,11 @@ saludar_a("Gonzalo")
 saludar_a("Musta", "Buenas")
 # Exercici 2: Parell o senar
 # Crea una funció es_parell(numero) que retorni True si el número és parell i False si no ho és.
+print("\nejercicio2:")
+def es_parell(numero): 
+    return numero % 2 == 0
+print(es_parell(4))
+print(es_parell(7))
 
 # Exercici 3: Mitjana d'una llista
 # Crea una funció mitjana(numeros) que rebi una llista de números i en retorni la mitjana.
