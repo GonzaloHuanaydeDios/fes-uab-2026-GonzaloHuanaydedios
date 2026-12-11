@@ -5,7 +5,12 @@
 # Exercici 1: Funció de salutació
 # Crea una funció saludar_a(nom, salutacio="Hola") que imprimeixi la salutació seguida del nom.
 # Prova-la amb i sense el segon argument.
+print("\n ejercicio1")
+def saludar_a (nom, salutacio="Hola"):
+    print(f"{salutacio}{nom}!")
 
+saludar_a("Gonzalo")
+saludar_a("Musta", "Buenas")
 # Exercici 2: Parell o senar
 # Crea una funció es_parell(numero) que retorni True si el número és parell i False si no ho és.
 
